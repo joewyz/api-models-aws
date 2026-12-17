@@ -15220,5 +15220,8 @@
         "smithy.api#documentation": "<p>Contains X.509 certificate attributes extracted from the certificate.</p>"
       }
     }
+  },
+  "metadata": {
+    "mockRelease": true
   }
 }
